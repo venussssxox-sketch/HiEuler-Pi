@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Personal/raw datasets and external evaluation corpora
+training/datasets/
+training/external_eval/
+
+# Training outputs and model artifacts (rebuild locally; see docs/ARTIFACTS.md)
+training/checkpoints/
+training/runs/
+*.pt
+*.pth
+*.onnx
+*.om
+*.engine
+*.h264
+
+# Compiler/runtime output
+kernel_meta/
+fusion_result.json
+*.atc.log
+build/
+dist/
+

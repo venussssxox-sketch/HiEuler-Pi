@@ -1,0 +1,29 @@
+name: quality
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  repository-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile Python sources
+        run: python -m compileall -q training models
+
+      - name: Reject accidentally committed large files
+        shell: bash
+        run: |
+          limit=$((20 * 1024 * 1024))
+          failed=0
+          while IFS= read -r -d '' path; do
+            size=$(stat -c '%s' "$path")
+            if (( size > limit )); then
+              echo "Tracked file exceeds 20 MiB: $path ($size bytes)"
+              failed=1
+            fi
+          done < <(git ls-files -z)
+          exit "$failed"
+

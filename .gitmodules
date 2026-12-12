@@ -1,0 +1,12 @@
+[submodule "OpenIPC-sensors-os04a10-reference"]
+	path = OpenIPC-sensors-os04a10-reference
+	url = https://github.com/OpenIPC/sensors.git
+[submodule "openhisilicon-HIVIEW"]
+	path = openhisilicon-HIVIEW
+	url = https://github.com/openhisilicon/HIVIEW.git
+[submodule "training/FERPlus"]
+	path = training/FERPlus
+	url = https://github.com/microsoft/FERPlus.git
+[submodule "training/opencv_zoo"]
+	path = training/opencv_zoo
+	url = https://github.com/opencv/opencv_zoo.git
