@@ -45,6 +45,7 @@ cd HiEuler-Pi
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+./scripts/check_repository.sh
 ```
 
 ## 快速使用
@@ -81,4 +82,3 @@ python training/train_ferplus_mobilenet.py \
 仓库不包含个人面部照片、原始训练数据、模型权重或厂商 SDK。使用 FER2013 镜像、FER+、AffectNet、RAF-DB 等数据前必须自行核验授权范围。表情分类只描述画面中的外观类别，不应被解释为心理状态、身份或健康判断。
 
 本仓库暂未声明统一开源许可证；第三方代码和模型分别遵循其上游许可。
-
